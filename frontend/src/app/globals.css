@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a1a0a;
+  --surface: #0f2510;
+  --border: #1a3a1b;
+  --gold: #f5c842;
+  --text: #e8e8e8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a1a0a; }
+::-webkit-scrollbar-thumb { background: #1a3a1b; border-radius: 3px; }
+
+/* Gold border utility */
+.gold-border { border: 1px solid #f5c842; }
+.gold-glow { box-shadow: 0 0 10px rgba(245,200,66,0.3); }
+
+/* Card base */
+.card {
+  @apply bg-felt-800 border border-felt-600 rounded-xl p-5;
+}
+
+/* Button base */
+.btn {
+  @apply px-4 py-2 rounded-lg font-semibold transition-all duration-200 cursor-pointer;
+}
+.btn-gold {
+  @apply btn bg-gold-500 text-black hover:bg-gold-400 active:scale-95;
+}
+.btn-danger {
+  @apply btn bg-red-700 text-white hover:bg-red-600 active:scale-95;
+}
+.btn-ghost {
+  @apply btn border border-felt-600 text-gray-300 hover:border-gold-500 hover:text-gold-400;
+}
+.btn-green {
+  @apply btn bg-green-700 text-white hover:bg-green-600 active:scale-95;
+}
